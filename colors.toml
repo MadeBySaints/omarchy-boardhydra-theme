@@ -7,6 +7,10 @@ accent = "#3ba597"            # hydra teal (center head / middle column)
 selection = "#2d2742"         # --panel3
 muted = "#6c6487"             # --faint
 
+# Boot splash and login screen
+splash_accent = "#3ba597"     # hydra teal
+splash_foreground = "#ece6f7" # --text
+
 background = "#15121f"        # --bg2
 dark_background = "#0d0b14"   # --bg
 darker_background = "#08070d"
