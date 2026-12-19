@@ -1,0 +1,67 @@
+name: Bug report
+description: Something in BoardHydra theme for Omarchy isn't working
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: |-
+      **Issues are public.** Don't post passwords, tokens, API keys or personal data, and check screenshots and logs for them first.
+
+      Found a security problem? Don't open an issue: see the [security policy](https://hydrasoftware.dev/security).
+- type: dropdown
+  id: area
+  attributes:
+    label: Where is the problem?
+    options:
+    - Colors
+    - Wallpapers
+    - Boot splash or login screen
+    - Install or update
+    - Something else
+  validations:
+    required: true
+- type: textarea
+  id: what-happened
+  attributes:
+    label: What happened?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    placeholder: |-
+      1.
+      2.
+      3.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What did you expect?
+  validations:
+    required: true
+- type: input
+  id: app
+  attributes:
+    label: Affected app
+    description: If the problem shows in one app, such as a terminal or editor.
+- type: input
+  id: omarchy-version
+  attributes:
+    label: Omarchy version
+    description: Run omarchy-version
+  validations:
+    required: true
+- type: input
+  id: display
+  attributes:
+    label: Screen resolution and scaling
+    description: For wallpaper problems.
+- type: textarea
+  id: extra
+  attributes:
+    label: Screenshots or logs
+    description: A screenshot is the most useful thing for a theme problem. Remove keys and personal data first.
